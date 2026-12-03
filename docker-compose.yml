@@ -1,0 +1,10 @@
+services:
+  almithaq:
+    build:
+      context: https://github.com/abtkare/almithaq.git#main
+      no_cache: true
+    image: almithaq-site:latest
+    container_name: almithaq-site
+    ports:
+      - "8097:80"
+    restart: unless-stopped
