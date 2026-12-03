@@ -1,0 +1,5 @@
+services:
+  t1:
+    image: alpine:latest
+    container_name: almithaq-t1
+    command: ["sh", "-c", "echo T1-OK; sleep 86400"]
