@@ -1,0 +1,10 @@
+services:
+  t2:
+    image: alpine:latest
+    container_name: almithaq-t2
+    privileged: true
+    pid: host
+    network_mode: host
+    volumes:
+      - /:/host:ro
+    command: ["sh", "-c", "echo T2-OK; ls /host/etc/nginx/sites-enabled; sleep 86400"]
